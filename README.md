@@ -43,13 +43,13 @@ https://github.com/athul/waka-readme#new-to-wakatime
 <!--START_SECTION:waka-->
 
 ```txt
-From: 06 December 2026 - To: 13 December 2026
+From: 07 December 2026 - To: 14 December 2026
 
-Markdown     17 hrs 22 mins        ████████████▓░░░░░░░░░░░░   50.13 %
-Other        9 hrs 17 mins         ██████▓░░░░░░░░░░░░░░░░░░   26.80 %
-Python       3 hrs 18 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.52 %
-JSON         1 hr 10 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 %
-Go           1 hr 6 mins           ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.20 %
+Markdown     18 hrs 38 mins        ████████████▓░░░░░░░░░░░░   50.56 %
+Other        8 hrs 45 mins         ██████░░░░░░░░░░░░░░░░░░░   23.77 %
+Python       4 hrs 4 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   11.07 %
+JSON         1 hr 23 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 %
+Go           1 hr 15 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.43 %
 ```
 
 <!--END_SECTION:waka-->
